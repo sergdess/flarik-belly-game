@@ -1,0 +1,14 @@
+Flarik • Sound effects from Wikimedia Commons
+
+happy.wav and brush.wav
+Whiskers' purr — Adam Cuerden, public domain
+https://commons.wikimedia.org/wiki/File:Whiskers%27_purr.ogg
+Two excerpts of a cat being petted. Filtered for purr and rustle respectively,
+level adjusted, crossfaded and converted to mono WAV.
+
+grumble.wav
+Gruñido gato (Chacha) — Luisalvaz
+https://commons.wikimedia.org/wiki/File:Gru%C3%B1ido_gato_(Chacha).ogg
+Excerpt, filtered, level adjusted, crossfaded and converted to mono WAV.
+Original and adapted recording licensed under CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/

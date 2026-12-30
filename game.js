@@ -15,6 +15,7 @@ let pointer, last, sampled, score = 0, done = false;
 const trace = [];
 function finish(result) {
   done = true;
+  window.flarikSound?.finish(result);
   face.src = result > 0 ? "happy.webp" : "angry.webp";
   hint.textContent = result > 0 ? "Фларик в восторге!" :
     result < 0 ? "Фларик устал от щекотки" : "Фларик решил отдохнуть";
@@ -56,6 +57,7 @@ function sample(event, start) {
     const zone = Number(zones[Math.floor((y-30)/45)*3 + Math.floor((x-40)*3/160)]) - 1;
     if (distance >= 2 && distance <= 46) {
       score += zone;
+      window.flarikSound?.stroke(zone, score);
       track.style.setProperty("--level", (60-score)/1.2 + "%");
       track.setAttribute("aria-valuenow", score);
       hint.textContent = zone > 0 ? "Мур-р-р… Ещё здесь!" : zone < 0 ? "Щекотно! Попробуй в другом месте" : "Поищи любимое место";
@@ -78,6 +80,7 @@ function sample(event, start) {
 }
 pet.onpointerdown = event => {
   if (done || pointer !== undefined || !event.isPrimary) return;
+  window.flarikSound?.unlock();
   pointer = event.pointerId;
   pet.setPointerCapture(pointer);
   last = null;
