@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Почеши животик</title>
+<link rel="stylesheet" href="game.css">
+<link rel="preload" href="angry.webp" as="image">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<main>
+  <header><small>✦　 Ф Л А Р И К 　✦</small><h1>Почеши животик</h1></header>
+  <section>
+    <div id="pet"><img draggable="false" src="belly.webp" alt="Живот Фларика"></div>
+    <aside>
+      <img id="face" src="happy.webp" alt="Фларик">
+      <div class="meter">
+        <b>♥</b>
+        <div role="meter" aria-label="Довольство" aria-valuemin="-60" aria-valuemax="60" aria-valuenow="0" id="track"><i></i></div>
+        <b>−</b>
+      </div>
+    </aside>
+  </section>
+  <footer aria-live="polite">Гладь животик и следи за мордочкой</footer>
+</main>
+<script src="game.js"></script>
+</html>
